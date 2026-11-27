@@ -1,0 +1,17 @@
+# Secrets (NEVER commit)
+**/secrets.h
+secrets.h
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
